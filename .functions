@@ -33,3 +33,4 @@ extract() {
 \n# Extract column from CSV\ncol() {\n    awk -F, "{print \$$1}" "$2"\n}
 \n# Show top 10 largest files in current directory\nbigfiles() {\n    find . -type f -exec du -h {} + | sort -rh | head -10\n}
 \n# Compress directory\ntarz() {\n    tar -czf "${1%/}.tar.gz" "$1"\n}
+\n# Get external IP\nmyip() {\n    curl -s ifconfig.me\n}
